@@ -1,0 +1,58 @@
+body{
+    background-image:url('./emgaidep.jpg');
+     background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: cover;
+      border:5px solid pink;
+       text-align: center;
+     width:500px;
+        margin-left:800px;
+        margin-top: 10px;
+        background-image: url('candy.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+         
+}
+.sayhello{
+    text-align: center;
+    font-size: 16px;
+    /* margin-left: 500px;
+    margin-top: 50px; */
+     color: black;
+     width: 50px;
+     text-decoration: none   
+     
+}
+
+.btn_no_email {
+margin-left: 50px;
+
+}
+
+.sayghet{
+    text-align: center;
+    color:black
+   
+}
+.ddd{
+
+     text-align: center;
+    font-size: 17px;
+    margin-right: 150px;
+    margin-top: 50px;
+    
+    width: 50px;
+ 
+}
+.nnn{
+    margin-left:160px;
+    border:90px;
+        text-align: center;
+    font-size: 16px;
+    margin-right: 150px;
+    margin-top: 10px;
+    width: 200px;
+    
+}
+

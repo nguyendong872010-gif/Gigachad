@@ -1,0 +1,42 @@
+body{
+    background-image:url('./ththao.jpg');
+     background-repeat: no-repeat;
+      background-attachment: fixed;
+  background-size: cover;
+}
+.classS{
+    text-align: center;
+}
+.classA{
+    border:1px solid black;
+    width: 450px;
+    background-color: pink;
+    height:450px;
+
+    text-align: center;
+    margin-left: 450px;
+    text-decoration: none;
+
+}
+.unknown{
+    font-size:40px;
+    color: red;
+    text-decoration: none;
+}
+#sigma{
+    font-size:40px;
+    text-decoration: none;
+}
+.btn_s{
+    height:50px;
+text-decoration: none;
+font-size:large;
+}
+.mmm{
+    height:90px;
+    text-decoration: none;
+}
+.L{
+    font-size:30px;
+    text-decoration: none;
+}

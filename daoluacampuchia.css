@@ -1,0 +1,50 @@
+.llll{
+      border-width: 7px;
+        border-color: pink ;
+        border-style:ridge;
+        text-align: center;
+        width: 800px;
+        margin-left:300px;
+        margin-top: 50px;
+         border-width: 7px;
+          background-image: url('gg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+.sayghet{
+    font-size: large;
+    color: blue;
+    text-align: center;
+}
+.css{
+  width:300px;
+  text-align: center;
+}
+.eee{
+  text-align: center;
+  color:red;
+}
+.lopp{
+   text-align: center;
+   color:blue
+}
+.LLL{
+  margin-left: 10px;
+color:red;
+}
+.que{
+  text-align: center;
+  color:aqua
+}
+.titanandamko{
+  background-color: pink;
+  margin-left: 100px;
+  margin-top: 100px;
+}
+body{
+     background-image: url('lgbt.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}

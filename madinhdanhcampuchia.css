@@ -1,0 +1,37 @@
+.lalala{
+    border:5px solid pink;
+    text-align: center;
+     width:500px;
+        margin-left:450px;
+        margin-top: 50px;
+    background-image: url('gg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+
+*{
+      background-image: url('xinchao.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+.qqq{
+     background-image: url('gg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+.anmama{
+     background-image: url('gg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+.aaa{
+    background-color: pink;
+    text-align: center;
+}
+
+
+
